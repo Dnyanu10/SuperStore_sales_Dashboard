@@ -12,7 +12,7 @@ The **DMart SuperStore Dashboard** is a business intelligence project developed 
 
 ## 📸 Dashboard Preview
 
-![DMart Dashboard](image.png)
+<img width="1327" height="743" alt="Image" src="https://github.com/user-attachments/assets/44c380f5-82f2-47c6-bbd4-53a60822fb47" />
 
 ---
 
